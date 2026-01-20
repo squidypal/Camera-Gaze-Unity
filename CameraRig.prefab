@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7940322263547323798}
   - component: {fileID: 8133174869934440618}
   - component: {fileID: 669256742229629020}
+  - component: {fileID: 4864300201412452950}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -137,6 +138,27 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &4864300201412452950
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3465922651853134764}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8078544dddfd53468587d4f869847e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.Interaction.Gaze.CameraGaze
+  activelyGazing: 0
+  gazeOffset: {x: 0, y: 0, z: 0}
+  rotationSpeed: 5
+  resetRotationSpeed: 3
+  movementSpeed: 5
+  activelyMoving: 0
+  smoothTime: 0.2
+  stopThreshold: 0.99995
+  positionStopThreshold: 0.01
 --- !u!1 &3485290160734781233
 GameObject:
   m_ObjectHideFlags: 0
@@ -146,6 +168,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6658604819923134179}
+  - component: {fileID: 1897700478232447965}
   m_Layer: 0
   m_Name: CameraRig
   m_TagString: Untagged
@@ -169,6 +192,27 @@ Transform:
   - {fileID: 3928811788421961292}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1897700478232447965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3485290160734781233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ae54fffeaefb0f48bcde7a2ff5d7aa0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SetPosition
+  target: {fileID: 0}
+  rotationalOffset: {x: 0, y: 0, z: 0}
+  lerpSpeed: 5
+  rotateX: 1
+  rotateY: 1
+  rotateZ: 1
+  invertX: 0
+  invertY: 0
+  invertZ: 0
 --- !u!1 &5674564870123495281
 GameObject:
   m_ObjectHideFlags: 0
